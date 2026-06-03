@@ -1,0 +1,17 @@
+# Executables
+*.exe
+*.out
+
+# DLL files
+*.dll
+
+# IDE
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+*.o
+*.obj
